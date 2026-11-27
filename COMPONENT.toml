@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-photino"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS Photino — web-based lightweight desktop shell"
