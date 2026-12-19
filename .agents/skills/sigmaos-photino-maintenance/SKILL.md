@@ -1,6 +1,6 @@
 ---
 name: sigmaos-photino-maintenance
-description: Maintain SigmaOS-photino (system): SigmaOS Photino — web-based lightweight desktop shell
+description: "Maintain SigmaOS-photino (system): SigmaOS Photino — web-based lightweight desktop shell"
 ---
 
 # SigmaOS-photino Maintenance & Parity Skill
