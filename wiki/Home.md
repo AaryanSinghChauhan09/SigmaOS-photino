@@ -4,7 +4,7 @@ SigmaOS Photino — web-based lightweight desktop shell
 
 ## Overview
 
-`SigmaOS-photino` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-photino` — SigmaOS Photino — web-based lightweight desktop shell. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
